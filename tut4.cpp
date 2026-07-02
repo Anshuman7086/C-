@@ -13,4 +13,4 @@ int main (){
     sum();
     cout<<glo<<a;
     return 0;
-}
+}                                          
